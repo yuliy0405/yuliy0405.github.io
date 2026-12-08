@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lena, personal assistant</title>
+<meta name="description" content="Lena is a single-user personal AI assistant that runs on its owner's own computer and connects to his own Google account through Google APIs.">
+<style>
+  :root { --ink:#241a10; --amber:#C97A1F; --amber-soft:#DD8E35; --bg:#fdfaf5; --muted:#6b5a45; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 64px 20px 80px; }
+  h1 { font-size: 30px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 40px; font-size: 15px; }
+  h2 { font-size: 17px; margin: 36px 0 8px; color: var(--amber); }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 20px; }
+  .card { border: 1px solid #eadfcd; border-left: 3px solid var(--amber-soft);
+          background: #fff; padding: 18px 20px; border-radius: 6px; }
+  a { color: var(--amber); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #eadfcd;
+           color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Lena</h1>
+  <p class="sub">A personal AI assistant for one user, running on that user's own computer.</p>
+
+  <div class="card">
+    <strong>Who this app is for.</strong>
+    <p style="margin-top:10px">Lena is a private, single-user assistant built and operated by Yuliy. It is not
+    published, sold, or offered to anyone else, and there is no account, sign-up, or website service to use.</p>
+  </div>
+
+  <h2>What it does</h2>
+  <p>Lena helps its owner keep up with his own information. Using Google APIs, it can:</p>
+  <ul>
+    <li>Read, search, label, and reply to his Gmail messages when he asks it to.</li>
+    <li>Help organise his mailbox: labels, filters, archiving.</li>
+    <li>Look at his Google Calendar to prepare a schedule and flag conflicts.</li>
+    <li>Open, upload to, and organise his Google Drive, Docs, and Sheets.</li>
+    <li>Research questions on the web and write up what it finds with sources.</li>
+  </ul>
+
+  <h2>Where the work happens</h2>
+  <p>Everything runs on the owner's own machine. The language model that reads and writes is served locally, on
+  that same hardware, not by a hosted service. When Lena reads his mail, the text goes from Google to his own
+  computer and back, and no copy is kept on any third-party server belonging to this app, because this app has no
+  servers.</p>
+
+  <h2>Nothing is collected here</h2>
+  <p>This page sets no cookies, loads no scripts, fonts, or images from anywhere else, and runs no analytics or
+  advertising trackers. It is a plain static page whose only purpose is to describe the app.</p>
+
+  <footer>
+    <p>Questions or concerns about how this app uses Google account data:
+    <a href="mailto:xccdd30@gmail.com">xccdd30@gmail.com</a></p>
+    <p>See also the <a href="privacy.html">privacy policy</a>. The owner can withdraw this app's access at any time
+    from his <a href="https://myaccount.google.com/permissions">Google account permissions</a> page.</p>
+  </footer>
+
+</div>
+</body>
+</html>
